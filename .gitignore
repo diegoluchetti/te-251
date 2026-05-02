@@ -1,0 +1,18 @@
+# Local/editor state
+.cursor/
+rag-exercicio/vault/.obsidian/workspace.json
+
+# Secrets
+.env
+*.env
+
+# Generated delivery artifacts
+rag-exercicio/reports/*.pdf
+rag-exercicio/reports/*_anexos.zip
+
+# Draft/private notes not part of the formal delivery
+rag-exercicio/vault/Extra-ideia.md
+
+# Python/cache artifacts
+__pycache__/
+*.pyc

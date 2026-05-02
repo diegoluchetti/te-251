@@ -1,0 +1,32 @@
+[
+  {
+    "id": "A1",
+    "tipo": "facto_curto",
+    "rag": false,
+    "prompt": "Em uma frase, o que e attention no contexto de Transformers?"
+  },
+  {
+    "id": "A2",
+    "tipo": "calculo_raciocinio",
+    "rag": false,
+    "prompt": "Se o contexto efetivo tem 4096 tokens e cada chunk do RAG tem 512 tokens sem overlap, qual o numero maximo de chunks completos no contexto, assumindo que ~500 tokens sao system e instrucoes? Justifique o raciocinio em ate 4 frases."
+  },
+  {
+    "id": "A3",
+    "tipo": "traducao_formato",
+    "rag": false,
+    "prompt": "Traduza para ingles: 'A avaliacao de sistemas RAG exige referencias e metricas alinhadas ao caso de uso.' Depois, enumere 3 topicos a verificar num relatorio cientifico."
+  },
+  {
+    "id": "A4",
+    "tipo": "limites_modelo",
+    "rag": false,
+    "prompt": "Cite 3 diferencas praticas entre fine-tuning supervisionado e RAG, sem usar tabelas."
+  },
+  {
+    "id": "A5",
+    "tipo": "citacao_tokens",
+    "rag": false,
+    "prompt": "Explique, em 5-7 linhas, por que a codificacao de tokens afeta o custo e o contexto, para um API pago baseado em tokens."
+  }
+]

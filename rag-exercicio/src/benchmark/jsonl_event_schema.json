@@ -1,0 +1,16 @@
+{
+  "timestamp": "2026-05-02T18:00:00-03:00",
+  "event": "benchmark_run",
+  "benchmark": "A",
+  "prompt_id": "A1",
+  "model": "gemma3:1b",
+  "rag_enabled": false,
+  "knowledge": null,
+  "temperature": 0.2,
+  "top_p": 0.9,
+  "latency_seconds": null,
+  "score": null,
+  "score_scale": "1-5",
+  "output_path": "raw/benchmark_outputs/A_A1_gemma3_1b.md",
+  "notes": "Preencher apos execucao"
+}
