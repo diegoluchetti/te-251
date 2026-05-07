@@ -1,0 +1,42 @@
+{
+  "B1": {
+    "question": "Under 14 CFR Part 25, which aircraft do these airworthiness requirements apply to?",
+    "rubric": "Must mention transport category airplanes and applicability of Part 25."
+  },
+  "B2": {
+    "question": "What does the proof-of-compliance rule generally require to demonstrate compliance?",
+    "rubric": "Must mention demonstrating compliance with applicable Part 25 requirements."
+  },
+  "B3": {
+    "question": "How does Part 25 address weight limits and center of gravity?",
+    "rubric": "Must mention weight limits, center-of-gravity limits, and approved envelope/conditions."
+  },
+  "B4": {
+    "question": "What kinds of takeoff or landing performance requirements appear in Part 25?",
+    "rubric": "Must mention takeoff/landing performance and specified conditions."
+  },
+  "B5": {
+    "question": "How does Part 25 address structural loads for transport category airplane design?",
+    "rubric": "Must mention loads, structural design criteria, and limit/ultimate when evidenced."
+  },
+  "B6": {
+    "question": "What concerns does Part 25 establish for aircraft control systems?",
+    "rubric": "Must mention control systems and operability/safety."
+  },
+  "B7": {
+    "question": "What kinds of fire protection requirements appear in Part 25?",
+    "rubric": "Must mention fire protection and applicable materials/systems."
+  },
+  "B8": {
+    "question": "How are equipment and instruments treated under Part 25 requirements?",
+    "rubric": "Must mention equipment, instruments, and applicable requirements."
+  },
+  "B9": {
+    "question": "What Part 25 concerns relate to electrical systems or the powerplant?",
+    "rubric": "Must mention electrical systems or powerplant, and safety or redundancy when applicable."
+  },
+  "B10": {
+    "question": "At a high level, compare how a Part 25 structural section and a systems section address design safety.",
+    "rubric": "Must mention two areas/sections and the relationship between structural and systems requirements."
+  }
+}

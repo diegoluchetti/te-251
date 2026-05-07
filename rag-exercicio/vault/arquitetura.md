@@ -26,7 +26,7 @@ flowchart TD
 
 ## Harness
 
-O harness inclui Cursor, AGENTS.md, vault Obsidian, arquivos JSONL, prompts versionados, logs, Open WebUI, Ollama, Git e verificacoes manuais/automatizadas. A decisao central e tratar documentacao e memoria como parte executavel do sistema, nao como pos-escrita.
+O harness inclui Cursor, AGENTS.md, vault Obsidian, arquivos JSONL, prompts versionados, logs, Open WebUI, Ollama, Git e verificacoes manuais/automatizadas. A decisao central e tratar documentacao e memoria como parte executavel do sistema, nao como pos-escrita. Trabalho recente em IHC sobre Obsidian como base de conhecimento pessoal (``second brain'') reforca que estrategias de organizacao orientadas a recuperacao influenciam a manutencao do corpus---argumento alinhado a usar Markdown ligado como memoria externa auditavel para humanos e agentes (Ferreira et al., arXiv:2509.20187 / INTERACT 2025).
 
 ## Fluxo De Benchmark
 
@@ -77,3 +77,10 @@ Cada execucao de benchmark deve produzir quatro rastros:
 2. linha preenchida em `reports/results.csv`;
 3. evento append-only no JSONL do modelo em `memory/`;
 4. marco de processo em `vault/log.md`.
+
+## Rota 4 (LLM Wiki)
+
+- Entrada: `route-02 ... part25_sections.jsonl`.
+- Transformacao: paginas Markdown por secao/subparte/conceito + grafo (`nodes.json`/`edges.json`) + indices CSV.
+- Execucao: retrieval lexical top-K sobre wiki + inferencia Studio.
+- Saidas: `route4_studio_eval.jsonl`, `route4_kpis_aggregate.tex`, `route_llama_r1234_aggregate.tex`.

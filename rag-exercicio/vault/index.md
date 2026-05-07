@@ -11,6 +11,7 @@
 - [[benchmark-a]]: benchmark model-only comum.
 - [[benchmark-b]]: benchmark RAG no corpus.
 - [[corpus-rag]]: fontes escolhidas e ingestao.
+- [[rotas-implementacao-extra]]: quatro rotas praticas para a etapa extra.
 - [[checklist-entrega]]: checklist final de ambiente, benchmarks, relatorio e Git.
 - [[agent-memory]]: memoria operacional do agente Cursor.
 - [[log]]: historico append-only.

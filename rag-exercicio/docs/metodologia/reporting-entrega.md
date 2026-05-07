@@ -4,9 +4,9 @@
 
 | Artefato | Caminho planejado | Fonte |
 |---|---|---|
-| Relatorio Markdown | `reports/TE251_2026-1_2E_rego_relatorio.md` | Vault, CSV, outputs |
-| Relatorio PDF | `reports/TE251_2026-1_2E_rego_relatorio.pdf` | Export do Markdown |
-| README curto | `reports/TE251_2026-1_2E_rego_README.md` | Ambiente e reproducao |
+| Relatorio Markdown | `reports/TE251_2026-1_2E_diegolr_relatorio.md` | Vault, CSV, outputs |
+| Relatorio PDF | `reports/TE251_2026-1_2E_diegolr_relatorio.pdf` | Export do Markdown |
+| README curto | `reports/TE251_2026-1_2E_diegolr_README.md` | Ambiente e reproducao |
 | Tabela CSV | `reports/results.csv` | Benchmarks A/B |
 | Screenshots | `raw/screenshots/` | Open WebUI Connections e Knowledge |
 | Outputs brutos | `raw/benchmark_outputs/` | Respostas por modelo/prompt |

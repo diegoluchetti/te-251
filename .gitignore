@@ -2,9 +2,25 @@
 .cursor/
 rag-exercicio/vault/.obsidian/workspace.json
 
+# Reference PDFs kept next to the repo root (corpus is under rag-exercicio/raw/corpus/)
+/*.pdf
+
+# IEEE paper sources (Overleaf / separate submission; not part of experiment track)
+rag-exercicio/extra-section-chunking/paper/
+
+# Cursor / local plugin caches not needed for reproduction
+rag-exercicio/docs/superpowers/
+
+# Optional packaged deliveries (not needed to rerun experiments)
+rag-exercicio/entregas/
+
 # Secrets
 .env
 *.env
+**/.env
+!**/.env*.example
+!**/.env.openwebui.example
+**/.env.openwebui
 
 # Generated delivery artifacts
 rag-exercicio/reports/*.pdf
@@ -16,3 +32,17 @@ rag-exercicio/vault/Extra-ideia.md
 # Python/cache artifacts
 __pycache__/
 *.pyc
+rag-exercicio/.pytest_cache/
+rag-exercicio/artifacts/
+rag-exercicio/unsloth_compiled_cache/
+rag-exercicio/meu-modelo-route3/
+
+# Unsloth runtime cache copies under routes
+rag-exercicio/extra-section-chunking/main/**/unsloth_compiled_cache/
+
+# Route 3: large training outputs
+rag-exercicio/extra-section-chunking/main/routes/route-03-unsloth-finetuning-runpod/data/generated/*
+!rag-exercicio/extra-section-chunking/main/routes/route-03-unsloth-finetuning-runpod/data/generated/.gitkeep
+rag-exercicio/extra-section-chunking/main/routes/route-03-unsloth-finetuning-runpod/**/wandb/
+rag-exercicio/extra-section-chunking/main/routes/route-03-unsloth-finetuning-runpod/**/*.pt
+**/train.local.yaml

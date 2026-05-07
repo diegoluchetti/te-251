@@ -1,0 +1,35 @@
+# Route 3 — RunPod stack fixo: Torch 2.4.1 + CUDA 12.4 wheels + Unsloth PyPI 2024.12.x
+#
+# NÃO uses `pip install unsloth @ git+https://github.com/unslothai/unsloth.git` sem tag:
+# a branch main exige torch>=2.11 e puxa transformers/TRL incompatíveis com torch 2.4.1+cu124,
+# o que gera `torch.int1` / `AutoProcessor` / cpp extensions skipped.
+#
+# Instalação: ver scripts/setup_runpod_venv.sh (cria .venv e instala na ordem certa).
+#
+# Para `pip install -r` directo (sem script), precisa do índice cu124:
+--extra-index-url https://download.pytorch.org/whl/cu124
+#
+# --- torch (wheels cu124) ---
+torch==2.4.1
+#
+# --- unsloth (PyPI) ---
+# Preferir o script `scripts/bootstrap_runpod_unsloth_venv.sh`: instala `unsloth==2024.12.12`
+# com `--no-deps` e pins explícitos (evita cadeia opcional de flash-attn em alguns extras).
+unsloth==2024.12.12
+unsloth_zoo==2024.12.7
+transformers==4.46.3
+trl==0.12.0
+datasets==3.0.0
+peft==0.13.2
+accelerate==1.0.1
+xformers==0.0.27.post2
+bitsandbytes==0.44.1
+pillow
+tyro
+hf-transfer
+protobuf>=3.20,<4
+cut-cross-entropy==24.12.3
+#
+# --- resto do harness (se não vier transitivamente) ---
+pyyaml>=6.0
+huggingface_hub>=0.24.0

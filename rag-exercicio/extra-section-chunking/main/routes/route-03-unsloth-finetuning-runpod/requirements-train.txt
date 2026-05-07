@@ -1,0 +1,13 @@
+# Pin versions on the RunPod image to match Unsloth install docs for your CUDA wheel.
+# Example (adjust torch index for your CUDA):
+# pip install --pre -U unsloth
+# See https://docs.unsloth.ai
+
+torch>=2.4.0
+transformers>=4.46.0
+datasets>=3.0.0
+peft>=0.13.0
+trl>=0.12.0
+pyyaml>=6.0
+accelerate>=1.0.0
+bitsandbytes>=0.44.0; platform_system != "Darwin"

@@ -1,6 +1,6 @@
-"""Future extractor for section-aware chunks.
+"""Planned extractor for section-aware chunks.
 
-Not implemented for the required TE-251 delivery. This placeholder documents the intended entry point.
+Not implemented for the required TE-251 delivery. This file documents the intended entry point for the extra track.
 """
 
 

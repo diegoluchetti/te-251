@@ -1,0 +1,34 @@
+# Full fine-tuning (all trainable base weights) — RunPod / large VRAM
+# Use a non-4-bit checkpoint (e.g. bf16). Do NOT set use_qlora with full_finetune.
+
+full_finetune: true
+use_qlora: false
+
+# Match HF instruct checkpoint (Llama 3.2 1B example; accept license on HF if needed)
+base_model_id: unsloth/Llama-3.2-1B-Instruct
+
+dataset_path: data/generated/sft_v1.jsonl
+output_dir: data/generated/fullft_out_v1
+max_seq_length: 2048
+
+# Full FT: smaller LR typical; tune on your pod
+learning_rate: 2.0e-5
+num_train_epochs: 1
+per_device_train_batch_size: 1
+gradient_accumulation_steps: 16
+optim: adamw_torch
+warmup_ratio: 0.03
+logging_steps: 10
+save_steps: 200
+eval_steps: 50
+train_ratio: 0.70
+val_ratio: 0.15
+test_ratio: 0.15
+load_best_model_at_end: true
+metric_for_best_model: eval_loss
+greater_is_better: false
+seed: 42
+
+# VRAM / RunPod (~USD 10 budget): prefer 48 GB class (e.g. A40 ~$0.44/hr) for comfortable
+# full FT on 1B + seq 2048; 32 GB (e.g. RTX PRO 4500) usually OK; 24 GB (4090) is tight.
+# See harness/runbook.md §3c. If OOM: lower max_seq_length (e.g. 1024), keep batch 1, raise grad_accum.

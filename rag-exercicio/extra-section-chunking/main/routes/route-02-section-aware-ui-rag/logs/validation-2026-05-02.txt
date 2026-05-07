@@ -1,0 +1,3 @@
+Validation passed
+Sections: 420
+Heading-only/short sections: 31

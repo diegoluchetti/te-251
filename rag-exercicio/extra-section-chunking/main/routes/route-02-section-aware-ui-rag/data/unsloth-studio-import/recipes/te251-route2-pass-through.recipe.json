@@ -1,0 +1,63 @@
+{
+  "recipe": {
+    "model_providers": [],
+    "mcp_providers": [],
+    "model_configs": [],
+    "seed_config": {
+      "source": {
+        "seed_type": "local",
+        "path": "/home/dlrego/te251-route2-unsloth-import/part25_section_seed.jsonl"
+      },
+      "sampling_strategy": "ordered",
+      "selection_strategy": null
+    },
+    "tool_configs": [],
+    "columns": [
+      {
+        "column_type": "expression",
+        "name": "pass_text",
+        "drop": false,
+        "expr": "{{ text }}",
+        "dtype": "str"
+      }
+    ],
+    "processors": []
+  },
+  "run": {
+    "rows": 10,
+    "preview": true,
+    "output_formats": ["jsonl"]
+  },
+  "ui": {
+    "nodes": [
+      { "id": "seed", "x": 520, "y": 200, "width": 400 },
+      { "id": "pass_text", "x": 520, "y": 520, "width": 400 }
+    ],
+    "edges": [
+      {
+        "from": "seed",
+        "to": "pass_text",
+        "type": "canvas",
+        "source_handle": "data-out-bottom",
+        "target_handle": "data-in-top"
+      }
+    ],
+    "layout_direction": "TB",
+    "seed_source_type": "local",
+    "seed_columns": [
+      "route",
+      "source_file",
+      "section_id",
+      "subpart",
+      "title",
+      "page_range",
+      "cross_references",
+      "modal_keywords",
+      "retrieval_label",
+      "text"
+    ],
+    "seed_drop_columns": [],
+    "seed_preview_rows": [],
+    "local_file_name": "part25_section_seed.jsonl"
+  }
+}

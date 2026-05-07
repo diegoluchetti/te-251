@@ -8,6 +8,8 @@ Executar com Knowledge/RAG acoplado ao corpus unico `raw/corpus/14_cfr_part_25_2
 
 Criar no minimo 10 perguntas cujas respostas estejam suportadas pelo documento de 403 paginas. Distribuir perguntas por secoes diferentes do Part 25 para avaliar recuperacao alem de busca superficial.
 
+**Idioma (2026-05):** texto canónico em **ingles** em `src/benchmark/benchmark_b_prompts_en.json` e `benchmark_b_questions.csv`; `benchmark_b_results.json` alinhado apos `migrate_benchmark_b_to_english.py`. Rota 1: `run_route1_benchmark_b_openwebui.py`; Rota 2: reexecutar `studio_route2_eval_batch.py`.
+
 ## Rubrica Recomendada
 
 Escala 1-3 por pergunta/modelo:

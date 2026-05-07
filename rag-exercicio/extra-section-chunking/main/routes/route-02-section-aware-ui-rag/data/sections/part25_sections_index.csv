@@ -1,0 +1,421 @@
+section_id,subpart,title,start_page,end_page,cross_references,modal_keywords,text_chars
+25.1,A,Applicability,22,22,,,21
+25.2,A,Special retroactive requirements,22,23,25.851|25.795|25.721|25.783|25.785|25.803|25.807|25.809|25.811|25.812|25.813|25.815|25.817|25.853|25.855|25.993|25.1359,must|required|unless,2701
+25.3,A,Special provisions for ETOPS type design approvals,23,23,,,110
+25.4,A,Definitions,23,23,25.807|25.1535,must|may|required,1381
+25.1535,A,"for an airplane manufactured on or after February 17, 2015, except that, for an airplane",23,24,25.2|25.4,required,1272
+25.5,A,Incorporations by reference,24,25,25.4,may,3238
+25.21,B,Proof of compliance,25,25,25.981,may|must,1450
+25.671,B,and 25.672,25,26,25.672|25.105|25.125|25.233|25.237|25.121|25.123|25.143|25.149|25.201|25.239|25.251|25.207|25.5|25.21,must,1550
+25.23,B,Load distribution limits,26,26,,,33
+25.25,B,Weight limits,26,27,25.105|25.107|25.109|25.111|25.113|25.115|25.121|25.123|25.143|25.149|25.201|25.207|25.239|25.251|25.21,must|may,3347
+25.27,B,Center of gravity limits,27,27,,must|may,205
+25.29,B,Empty weight and corresponding center of gravity,27,27,25.959|25.25,must|required,1985
+25.31,B,Removable ballast,27,28,,may,124
+25.33,B,Propeller speed and pitch limits,28,28,,,192
+25.101,B,General,28,30,25.125|25.31|25.119|25.121,must|unless|may|required,4144
+25.103,f,Stall speed,30,31,25.109|25.125|25.101,may|must,1886
+25.105,f,Takeoff,31,32,25.107|25.109|25.111|25.113|25.115|25.121|25.21|25.103,required|may|must,2884
+25.107,f,Takeoff speeds,32,33,25.149|25.121|25.111|25.143|25.105|25.113,must|may|required,5515
+25.109,f,Accelerate-stop distance,33,37,25.101,may|must|unless|required|shall,5978
+25.111,f,Takeoff path,37,38,25.101|25.105|25.21|25.109,must|may,3541
+25.113,f,Takeoff distance and takeoff run,38,39,25.21|25.111,must|may,2879
+25.115,f,Takeoff flight path,39,39,,,127
+25.117,f,Climb: general,39,39,25.119|25.121|25.111,must,1206
+25.111,f,for a wet runway; or,39,39,25.113|25.117,shall|must|may,1320
+25.119,f,Landing climb: All-engines-operating,39,40,,may,437
+25.121,f,Climb: One-engine-inoperative,40,42,25.125|25.21|25.111|25.119|25.115,must|unless|may,5621
+25.123,f,En route flight paths,42,42,25.21|25.121,may|must,2620
+25.125,f,Landing,42,44,25.21|25.149|25.143,must|may,2777
+25.143,f,General,44,47,25.21|25.125|25.121,required|must|unless,7563
+25.145,f,Longitudinal control,47,48,25.103|25.201,must|may|required,2511
+25.147,f,Directional and lateral control,48,49,25.145,must|required,3051
+25.149,f,Minimum control speed,49,51,25.147|25.121,must|required|may,5881
+25.161,f,Trim,51,52,25.149,must|may,2932
+25.171,f,General,52,52,25.173|25.177|25.123|25.161,must|required|may,2471
+25.173,f,Static longitudinal stability,52,53,25.175,must,216
+25.175,f,Demonstration of static longitudinal stability,53,55,25.173|25.27|25.1521,must|required|may,5868
+25.177,f,Static lateral-directional stability,55,56,25.175,must|may|unless,2575
+25.181,f,Dynamic stability,56,56,,,201
+25.201,f,Stall demonstration,56,57,25.203|25.103|25.181,must|required,2376
+25.203,f,Stall characteristics,57,57,,,129
+25.207,f,Stall warning,57,59,25.201|25.103|25.21,must|may,7028
+25.231,f,Longitudinal stability and control,59,59,,,144
+25.233,f,Directional stability and control,59,60,25.21|25.203|25.201|25.237|25.207,required|must|may,2922
+25.235,f,Taxiing condition,60,60,,may,206
+25.237,f,Wind velocities,60,60,,,204
+25.239,f,"Spray characteristics, control, and stability on water",60,61,25.21|25.233,must|may,2378
+25.251,f,Vibration and buffeting,61,61,25.231|25.1505|25.239,must|may,3020
+25.253,f,High-speed characteristics,61,63,25.143|25.147|25.175|25.177|25.181|25.21,must|unless|may,3682
+25.255,f,Out-of-trim characteristics,63,64,25.655|25.333|25.337|25.251|25.253,must|required|may,2857
+25.301,C,Loads,64,64,,,112
+25.302,C,Interaction of systems and structures,64,68,25.301|25.397|25.255|25.331|25.345|25.341|25.349|25.367|25.427|25.351|25.473|25.491,must|required|unless,7856
+25.303,C,Factor of safety,68,68,,unless|must,353
+25.305,C,Strength and deformation,68,69,25.302,must|may,2922
+25.307,C,Proof of structure,69,69,,,262
+25.321,C,General,69,70,25.305,unless|must|may|required,3023
+25.331,m,Symmetric maneuvering conditions,70,72,25.397|25.255|25.333|25.337|25.335,may|must,4974
+25.333,m,Flight maneuvering envelope,72,73,25.337|25.1501|25.331,may|shall|must,1307
+25.335,m,Design airspeeds,73,75,25.341|25.175|25.697,must|may|unless,5270
+25.337,m,Limit maneuvering load factors,75,76,,,137
+25.341,m,Gust and turbulence loads,76,80,25.337|25.1527|25.321,must|may|should|required,7100
+25.343,m,Design fuel and oil loads,80,81,25.341|25.1001,must|may,2520
+25.345,m,High lift devices,81,81,,,372
+25.349,m,Rolling conditions,81,82,25.335|25.341|25.337|25.345,must,2647
+25.351,m,Yaw maneuver conditions,82,83,25.301|25.341|25.349,must|may|required,3360
+25.353,m,Rudder control reversal conditions,83,83,,must|may,1163
+25.361,m,Engine and auxiliary power unit torque,83,84,25.333|25.353,must,1834
+25.362,m,Engine failure loads,84,84,25.361,must,2628
+25.363,m,Side load on engine and auxiliary power unit mounts,84,85,,,199
+25.365,m,Pressurized compartment loads,85,86,25.333|25.363,must|may,2911
+25.367,m,Unsymmetrical loads due to engine failure,86,86,25.365,may|must,2917
+25.371,m,Gyroscopic loads,86,87,25.331|25.341|25.349|25.351|25.473|25.479|25.481|25.333,must,589
+25.373,m,Speed control devices,87,87,,,349
+25.391,m,Control surface loads: General,87,87,25.331|25.341|25.349|25.351|25.397|25.333|25.337|25.393|25.407|25.427|25.445|25.367,must|may,1743
+25.393,m,Loads parallel to hinge line,87,88,,,38
+25.395,m,Control system,88,88,,,204
+25.397,m,Control system loads,88,89,25.391|25.393,must|may,2665
+25.399,m,Dual control system,89,89,25.395|25.397,must,685
+25.405,m,Secondary control system,89,90,,must|may,624
+25.407,m,Trim tab effects,90,90,,must,307
+25.409,m,Tabs,90,90,,,14
+25.415,m,Ground gust conditions,90,92,25.333|25.397|25.405,required|must|may,4077
+25.427,m,Unsymmetrical loads,92,92,,,72
+25.445,m,Auxiliary aerodynamic surfaces,92,93,25.397|25.331|25.341|25.305|25.415,must,2843
+25.457,m,Wing flaps,93,93,25.345,must,281
+25.459,m,Special devices,93,93,,must,267
+25.471,m,General,93,94,25.391|25.1583|25.445,must|may,2218
+25.473,m,Landing load conditions and assumptions,94,94,,may,173
+25.477,m,Landing gear arrangement,94,94,25.479|25.485,,206
+25.479,m,Level landing conditions,94,95,25.485|25.481|25.723|25.473,may|unless|must,2087
+25.481,m,Tail-down landing conditions,95,96,25.473|25.479,must,3180
+25.483,m,One-gear landing conditions,96,96,,,351
+25.485,m,Side load conditions,96,96,25.479,must,204
+25.487,m,Rebound landing condition,96,96,25.479|25.481,must|may,1914
+25.489,m,Ground handling conditions,96,97,,unless|must,151
+25.491,m,through 25.509 with the airplane at the design ramp weight (the maximum weight for ground handling,97,97,25.509,may,324
+25.491,m,"Taxi, takeoff and landing roll",97,97,,may,365
+25.493,m,Braked roll conditions,97,98,25.489,must|may|unless,3197
+25.495,m,Turning,98,98,,must,387
+25.497,m,Tail-wheel yawing,98,98,25.495,,489
+25.499,m,Nose-wheel yaw and steering,98,99,,,216
+25.503,m,Pivoting,99,99,25.493|25.497,must|required|may,2677
+25.507,m,Reversed braking,99,100,,,26
+25.509,m,Towing loads,100,101,25.507,must,3001
+25.511,m,Ground load: unsymmetrical loads on multiple-wheel units,101,101,25.509,may|must,1656
+25.519,m,Jacking and tie-down provisions,101,103,25.485|25.493|25.511,may|must,3361
+25.521,m,General,103,103,,,17
+25.523,m,Design weights and center of gravity positions,103,103,,,153
+25.525,m,Application of loads,103,104,25.523|25.537|25.531|25.527|25.533|25.519,must|unless|may,2923
+25.527,m,Hull and main float load factors,104,105,25.531|25.525,must|may,2169
+25.529,m,Hull and main float landing conditions,105,105,,,48
+25.531,m,Hull and main float takeoff condition,105,106,25.527|25.529,must,2786
+25.533,m,Hull and main float bottom pressures,106,107,25.527,must,3586
+25.535,m,Auxiliary float loads,107,109,,must|may,3194
+25.537,m,Seawing loads,109,109,,must,112
+25.561,m,General,109,110,25.533|25.535,must|may,1053
+25.562,m,Emergency landing dynamic conditions,110,112,25.561,must|shall|should|may,5304
+25.563,m,Structural ditching provisions,112,112,25.801,must,157
+25.571,m,Damage-tolerance and fatigue evaluation of structure,112,114,25.1529|25.562|25.337|25.345|25.341|25.349|25.367|25.427|25.351|25.473|25.491|25.493,may|must|required,7505
+25.581,m,Lightning protection,114,115,25.571,required|must|may,2336
+25.601,D,General,115,115,,may|must,217
+25.603,D,Materials,115,115,,must,277
+25.605,D,Fabrication methods,115,115,,,128
+25.607,D,Fasteners,115,116,25.601,must|required|may|unless,1727
+25.609,D,Protection of structure,116,116,,must,66
+25.611,D,Accessibility provisions,116,116,,,129
+25.613,D,Material strength properties and material design values,116,117,25.1529|25.1719|25.609,must|may|required,2514
+25.619,D,Special factors,117,117,25.303|25.621|25.625,must,324
+25.621,D,Casting factors,117,119,25.305|25.613,may|must,5469
+25.623,D,Bearing factors,119,119,,,25
+25.625,D,Fitting factors,119,120,25.305|25.621,may|must,2562
+25.629,D,Aeroelastic stability requirements,120,122,25.785|25.335|25.625|25.571|25.631|25.671|25.672|25.1309,must|required|may|unless,6682
+25.631,D,Bird strike damage,122,122,25.335,must,714
+25.651,D,Proof of strength,122,122,,,27
+25.655,D,Installation,122,122,,,22
+25.657,D,Hinges,122,122,25.619|25.625|25.161|25.631,required|must|may,1479
+25.671,D,General,122,123,,,70
+25.672,D,Stability augmentation and automatic and power-operated systems,123,124,25.671,must|may,3188
+25.675,D,Stops,124,124,,,114
+25.677,D,Trim systems,124,125,25.671|25.672,must|unless,3086
+25.679,D,Control system gust locks,125,125,,,35
+25.681,D,Limit load static tests,125,125,,,33
+25.683,D,Operation tests,125,126,25.677,must,2505
+25.685,D,Control system details,126,126,,,131
+25.689,D,Cable systems,126,126,,,23
+25.693,D,Joints,126,126,25.689|25.685,must|may,2283
+25.697,D,"Lift and drag devices, controls",126,127,,,176
+25.699,D,Lift and drag device indicator,127,127,,,80
+25.701,D,Flap and slat interconnection,127,128,25.101|25.697,must|unless,3062
+25.703,D,Takeoff warning system,128,128,,must,171
+25.721,D,General,128,129,25.671|25.701,must|required,2484
+25.723,D,Shock absorption tests,129,129,25.725-|25.727,may,108
+25.729,D,Retracting mechanism,129,131,25.473|25.721|25.345,must|may|unless|required,6432
+25.731,D,Wheels,131,131,,,157
+25.733,D,Tires,131,132,25.735|25.729,must|unless|may,2400
+25.735,D,Brakes and braking systems,132,134,25.125|25.733,must|may|unless|required,7386
+25.737,D,Skis,134,134,,must,215
+25.751,D,Main float buoyancy,134,134,,must,56
+25.753,D,Main float design,134,134,25.521,must,104
+25.755,D,Hulls,134,134,25.731|25.735,must|may|required,1878
+25.771,D,Pilot compartment,134,135,,,124
+25.772,D,Pilot compartment doors,135,135,,,245
+25.773,D,Pilot compartment view,135,137,25.1523|25.779|25.771|25.1420|25.1309|25.1381,must|may|required,6278
+25.775,D,Windshields and windows,137,138,25.335|25.1523|25.773,must|may|unless,3481
+25.777,D,Cockpit controls,138,138,,,125
+25.779,D,Motion and effect of cockpit controls,138,140,25.1523|25.781|25.775,must|required,3797
+25.781,D,Cockpit control knob shape,140,141,25.779,must,623
+25.783,D,Fuselage doors,141,144,25.607|25.807|25.809|25.812|25.629,must|required|may,9803
+25.785,D,"Seats, berths, safety belts, and harnesses",144,146,25.561|25.562|25.395|25.625,must|may|required,3811
+25.787,D,Stowage compartments,146,147,25.561|25.785,required|must,3391
+25.789,D,Retention of items of mass in passenger and crew compartments and galleys,147,147,,,179
+25.791,D,Passenger information signs and placards,147,147,,,152
+25.793,D,Floor surfaces,147,148,25.561|25.787,must|should|may,2584
+25.795,D,Security considerations,148,150,25.365,required|must|may,6269
+25.801,D,Ditching,150,151,25.807|25.1411|25.1415|25.795,must|required|may,3145
+25.803,D,Emergency evacuation,151,151,,,75
+25.807,D,Emergency exits,151,154,25.801|25.810|25.809|25.812,unless|must|required|may|shall,12001
+25.809,D,Emergency exit arrangement,154,156,,must|may|required,3779
+25.810,D,Emergency egress assist means and escape routes,156,158,25.561|25.809,must|required|may|unless,7019
+25.811,D,Emergency exit marking,158,159,25.810,must|may,3122
+25.812,D,Emergency lighting,159,162,25.811|25.810,required|must|may,10542
+25.813,D,Emergency exit access,162,164,25.561|25.811|25.812|25.810|25.807,required|must|unless|may,7179
+25.815,D,Width of aisle,164,164,25.561|25.813,must|may|required,2316
+25.817,D,Maximum number of seats abreast,164,165,,may,219
+25.819,D,Lower deck service compartments (including galleys),165,166,25.785|25.817,may|must|should|required,3134
+25.820,D,Lavatory doors,166,166,,must|may,319
+25.831,D,Ventilation,166,167,25.820,must|may|unless|required,2891
+25.832,D,Cabin ozone concentration,167,168,25.831,must,1591
+25.833,D,Combustion heating systems,168,168,,must,130
+25.841,D,Pressurized cabins,168,169,25.832|25.1447,must|required|may,5990
+25.843,D,Tests for pressurized cabins,169,170,,,54
+25.851,D,Fire extinguishers,170,171,25.365|25.843,must,2314
+25.853,D,Compartment interiors,171,172,25.851,must|required,3077
+25.854,D,Lavatory fire protection,172,172,,,131
+25.855,D,Cargo or baggage compartments,172,173,25.857|25.853,must|may,3091
+25.856,D,Thermal/Acoustic insulation materials,173,174,25.857|25.1721|25.855,unless|must|may,2712
+25.857,D,Cargo compartment classification,174,175,25.856,must|may,2957
+25.858,D,Cargo or baggage compartment smoke or fire detection systems,175,175,,must,354
+25.859,D,Combustion heater fire protection,175,177,25.1181|25.1191|25.1195|25.1203|25.857,required|must|unless|may,5312
+25.863,D,Flammable fluid fire protection,177,178,25.1121|25.1123|25.859,must|required,2804
+25.865,D,"Fire protection of flight controls, engine mounts, and other flight structure",178,178,,must,432
+25.867,D,Fire protection: other components,178,178,,,83
+25.869,D,Fire protection: systems,178,178,25.831|25.863|25.1713|25.1183,must|may,1884
+25.871,D,Leveling means,178,179,,must,156
+25.875,D,Reinforcement near propellers,179,179,,,39
+25.899,D,Electrical bonding and protection against static electricity,179,179,,,141
+25.901,E,Installation,179,180,25.871,must|may|unless,1833
+25.903,E,Engines,180,181,25.1309|25.901,must|unless|may,5694
+25.904,E,Automatic takeoff thrust control system (ATTCS),181,182,,must,357
+25.905,E,Propellers,182,182,,,243
+25.907,E,Propeller vibration and fatigue,182,183,25.904,must|may,2293
+25.925,E,Propeller clearance,183,183,,unless|may,367
+25.929,E,Propeller deicing,183,183,,,127
+25.933,E,Reversing systems,183,184,25.239|25.1181|25.1185|25.1189|25.907,must|unless,2355
+25.934,E,Turbojet engine thrust reverser system tests,184,184,,must,196
+25.937,E,Turbopropeller-drag limiting systems,184,184,25.367,must,468
+25.939,E,Turbine engine operating characteristics,184,185,25.1309|25.933,must|may,2627
+25.941,E,"Inlet, engine, and exhaust compatibility",185,185,,,219
+25.943,E,Negative acceleration,185,185,25.333,may|must,444
+25.945,E,Thrust or power augmentation system,185,186,25.143|25.939,may|must|required,2196
+25.951,E,General,186,186,,,236
+25.952,E,Fuel system analysis and test,186,187,25.1455|25.945,must|may|required,2560
+25.953,E,Fuel system independence,187,187,25.903,must,97
+25.954,E,Fuel system lightning protection,187,187,,,110
+25.955,E,Fuel flow,187,188,25.1529|25.952,may|must|required,2525
+25.957,E,Flow between interconnected tanks,188,188,,must,243
+25.959,E,Unusable fuel supply,188,188,,must,495
+25.961,E,Fuel system hot weather operation,188,189,25.959|25.1527|25.955,must|may,2308
+25.963,E,Fuel tanks: general,189,191,25.961|25.561,must|may,5310
+25.965,E,Fuel tank tests,191,192,25.721|25.963,may|must|unless,3064
+25.967,E,Fuel tank installations,192,192,25.1185|25.965,must|required|unless|may,2997
+25.969,E,Fuel tank expansion space,192,193,25.979,must|may,404
+25.971,E,Fuel tank sump,193,193,,,24
+25.973,E,Fuel tank filler connection,193,193,,must,356
+25.975,E,Fuel tank vents and carburetor vapor vents,193,194,25.967,may|must|unless,1904
+25.977,E,Fuel tank outlet,194,194,25.975,may|must|unless,2396
+25.979,E,Pressure fueling system,194,195,,may,219
+25.981,E,Fuel tank explosion prevention,195,196,25.954|25.979|25.5|25.1529,must|may|required,6300
+25.991,E,Fuel pumps,196,197,,,20
+25.993,E,Fuel system lines and fittings,197,197,,,140
+25.994,E,Fuel system components,197,197,25.721,must,349
+25.995,E,Fuel valves,197,197,25.1189|25.991,must|required|may,2102
+25.997,E,Fuel strainer or filter,197,198,,must,371
+25.999,E,Fuel system drains,198,198,,,127
+25.1001,E,Fuel jettisoning system,198,199,25.119|25.121|25.997,must|unless|required,2682
+25.1011,E,General,199,199,25.1001,must|may|unless,2828
+25.1013,E,Oil tanks,199,200,25.967|25.1011,may|must|unless,3184
+25.1015,E,Oil tank tests,200,201,,must,177
+25.1017,E,Oil lines and fittings,201,201,,,33
+25.1019,E,Oil strainer or filter,201,202,25.965|25.993|25.1183|25.1015,may|must|unless,2590
+25.1021,E,Oil system drains,202,202,,must,165
+25.1023,E,Oil radiators,202,202,,,24
+25.1025,E,Oil valves,202,202,,,21
+25.1027,E,Propeller feathering system,202,203,25.1305|25.1189|25.1019,must|required|may,2292
+25.1041,E,General,203,203,,must,445
+25.1043,E,Cooling tests,203,203,25.1041|25.1045,must|may|unless,2514
+25.1045,E,Cooling test procedures,203,204,,,149
+25.1091,E,Air induction,204,205,25.1041|25.121|25.1045,must|unless|may|required,2932
+25.1093,E,Induction system icing protection,205,206,25.1091|25.1521,must|may|unless,6128
+25.1101,E,Carburetor air preheater design,206,207,,must,109
+25.1103,E,Induction system ducts and air duct systems,207,207,,,153
+25.1105,E,Induction system screens,207,207,25.1101,must|may|required|unless,2500
+25.1107,E,Inter-coolers and after-coolers,207,208,,must,209
+25.1121,E,General,208,208,,,192
+25.1123,E,Exhaust piping,208,208,25.1107,must|may,2180
+25.1125,E,Exhaust heat exchangers,208,209,,,198
+25.1127,E,Exhaust driven turbo-superchargers,209,209,,,81
+25.1141,E,Powerplant controls: general,209,210,25.777|25.781|25.1555|25.1125,must|may,2598
+25.1142,E,Auxiliary power unit controls,210,210,,must,211
+25.1143,E,Engine controls,210,210,25.1141,must|required,2024
+25.1145,E,Ignition switches,210,211,,,126
+25.1147,E,Mixture controls,211,211,,,27
+25.1149,E,Propeller speed and pitch controls,211,211,,,45
+25.1153,E,Propeller feathering controls,211,211,25.1145,may|must|required,2047
+25.1155,E,Reverse thrust and propeller pitch settings below the flight regime,211,212,,must|may,498
+25.1157,E,Carburetor air temperature controls,212,212,,must,123
+25.1159,E,Supercharger controls,212,212,,must,188
+25.1161,E,Fuel jettisoning system controls,212,212,,must|may,222
+25.1163,E,Powerplant accessories,212,212,,,131
+25.1165,E,Engine ignition systems,212,213,25.1155,must,1537
+25.1167,E,Accessory gearboxes,213,213,,,195
+25.1181,E,Designated fire zones; regions included,213,214,25.1165,must|may|unless,2366
+25.1182,E,"Nacelle areas behind firewalls, and engine pod attaching structures containing",214,214,,may,150
+25.1183,E,Flammable fluid-carrying components,214,215,25.859|25.863|25.865|25.867|25.869|25.1185|25.1203|25.1103|25.1165|25.1187|25.1189|25.1195|25.1181,must|unless|may,2838
+25.1185,E,Flammable fluids,215,215,,,166
+25.1187,E,Drainage and ventilation of fire zones,215,215,,,49
+25.1189,E,Shutoff means,215,216,25.1183|25.1181|25.1185,may|unless|must|required,2820
+25.1191,E,Firewalls,216,216,,,20
+25.1192,E,Engine accessory section diaphragm,216,216,25.1191,must,305
+25.1193,E,Cowling and nacelle skin,216,216,25.1187|25.1189,may|must|unless,2206
+25.1195,E,Fire extinguishing systems,216,217,,,136
+25.1197,E,Fire extinguishing agents,217,218,25.1191|25.1193,must|may,3046
+25.1199,E,Extinguishing agent containers,218,218,,,179
+25.1201,E,Fire extinguishing system materials,218,218,,,46
+25.1203,E,Fire detector system,218,219,25.1197,must|may|unless,2598
+25.1207,E,Compliance,219,219,25.1181|25.1203,unless|must,266
+25.1301,F,Function and installation,219,220,25.1731|25.1203,must|unless|may,1825
+25.1302,F,Installed systems and equipment for use by the flightcrew,220,220,25.1301,must|may|required,2650
+25.1303,F,Flight and navigation instruments,220,221,,may,218
+25.1305,F,Powerplant instruments,221,223,25.1303|25.997,required|must|may,5535
+25.1307,F,Miscellaneous equipment,223,224,25.1019|25.1305,required|must,2912
+25.1309,F,"Equipment, systems, and installations",224,225,25.671|25.735|25.810|25.812|25.903|25.1193|25.905,must|required,3060
+25.1310,F,Power source capacity and distribution,225,225,,,91
+25.1316,F,Electrical and electronic system lightning protection,225,226,25.1529|25.1309,must|required|may,2631
+25.1317,F,High-intensity Radiated Fields (HIRF) Protection,226,226,25.1316,must|unless|may,2954
+25.1321,F,Arrangement and visibility,226,227,,,132
+25.1322,F,Flightcrew alerting,227,228,25.1303|25.1321,must|required|may,2536
+25.1323,F,Airspeed indicating system,228,230,25.1322|25.111|25.1420,may|must|required|unless,5750
+25.1324,F,Angle of attack system,230,230,25.1323,must,466
+25.1325,F,Static pressure systems,230,232,25.1420|25.1323,required|must|unless|may,5334
+25.1326,F,Pitot heat indication systems,232,232,,must,325
+25.1327,F,Magnetic direction indicator,232,232,,,39
+25.1329,F,Flight guidance system,232,234,25.1309|25.1325|25.143,must|may,5862
+25.1331,F,Instruments using a power supply,234,234,,,142
+25.1333,F,Instrument systems,234,234,25.1303,required,233
+25.1337,F,Powerplant instruments,234,235,25.1303|25.1329,required|must|may|should|unless,2820
+25.1351,F,General,235,236,25.993|25.1183|25.959|25.1337,must|may|required,3027
+25.1353,F,Electrical equipment and installations,236,237,25.1309|25.1351,must|may,3020
+25.1355,F,Distribution system,237,238,25.1353,must|may|unless|required,2754
+25.1357,F,Circuit protective devices,238,238,,,136
+25.1360,F,Precautions against injury,238,238,,,79
+25.1362,F,Electrical supplies for emergency conditions,238,238,25.1357,must|required|unless|may,2725
+25.1363,F,Electrical system tests,238,239,,,34
+25.1365,F,"Electrical appliances, motors, and transformers",239,239,,,173
+25.1381,F,Instrument lights,239,240,25.1309|25.1357|25.1363,must|may|unless|required,2672
+25.1383,F,Landing lights,240,240,,,25
+25.1385,F,Position light system installation,240,240,,,144
+25.1387,F,Position light system dihedral angles,240,241,25.1397|25.1383,must|may,2621
+25.1389,F,Position light distribution and intensities,241,241,,,54
+25.1391,F,Minimum intensities in the horizontal plane of forward and rear position lights,241,241,25.1385|25.1393|25.1395,must|may,2525
+25.1393,F,if the overlap intensities in relation to the main beam intensities do not adversely affect,241,242,25.1395|25.1387|25.1391,may,802
+25.1393,F,Minimum intensities in any vertical plane of forward and rear position lights,242,242,,must,357
+25.1395,F,Maximum intensities in overlapping beams of forward and rear position lights,242,242,25.1389|25.1393,may,828
+25.1397,F,Color specifications,242,243,,must,686
+25.1399,F,Riding light,243,243,,,23
+25.1401,F,Anticollision light system,243,245,25.1395|25.1397,required|must|may,3677
+25.1403,F,Wing icing detection lights,245,245,,unless|must,534
+25.1411,F,General,245,245,25.810|25.1415,required|must,1273
+25.1415,F,must be near an exit available during an unplanned ditching,245,246,25.1403|25.1411,must,539
+25.1415,F,Ditching equipment,246,246,,,251
+25.1419,F,Ice protection,246,247,25.1415|25.801|25.1411,must|required|unless,2863
+25.1420,F,Supercooled large drop icing conditions,247,248,25.1419,must|may|unless|required,5777
+25.1421,E,Megaphones,248,249,25.561,must,255
+25.1423,E,Public address system,249,249,,required|must,211
+25.1431,E,Electronic equipment,249,250,25.1309|25.1355|25.1421,may|required|must,2425
+25.1433,E,Vacuum systems,250,250,,must,331
+25.1435,E,Hydraulic systems,250,251,25.1431,must|may,2048
+25.1438,E,Pressurization and pneumatic systems,251,251,25.1435|25.863|25.1183|25.1185|25.1189|25.1541,must|required|may,2937
+25.1439,E,Protective breathing equipment,251,252,,,94
+25.1441,E,Oxygen equipment and supply,252,252,25.1443|25.1453|25.1439,must|shall|required,3206
+25.1443,E,Minimum mass flow of supplemental oxygen,252,253,,,51
+25.1445,E,Equipment standards for the oxygen distributing system,253,253,25.1441,must|required|may,3334
+25.1447,E,Equipment standards for oxygen dispensing units,253,255,25.1445,may|must|required,3815
+25.1449,E,Means for determining use of oxygen,255,255,,must,162
+25.1450,E,Chemical oxygen generators,255,255,,,121
+25.1453,E,Protection of oxygen equipment from rupture,255,255,25.795|25.1447,must|required|may|unless,2045
+25.1455,E,Draining of fluids subject to freezing,255,256,,may|must,323
+25.1457,E,Cockpit voice recorders,256,258,25.1455,required|must|may|shall,6261
+25.1459,E,Flight data recorders,258,259,25.1323|25.1325|25.1327|25.1457,required|must|may,3171
+25.1461,E,Equipment containing high energy rotors,259,259,,,140
+25.1501,G,General,259,260,25.1503|25.1533|25.1459,must|may|required|shall,2435
+25.1503,G,Airspeed limitations: general,260,260,,must,232
+25.1505,G,Maximum operating limit speed,260,260,25.335|25.253,may|unless|must,799
+25.1507,G,Maneuvering speed,260,260,25.335,must,159
+25.1511,G,Flap extended speed,260,260,25.335|25.345,must,236
+25.1513,G,Minimum control speed,260,260,25.149,must,136
+25.1515,G,Landing gear speeds,260,260,25.1541|25.1587|25.729|25.1501,must|may,1023
+25.1516,G,Other speed limitations,260,261,,must,147
+25.1517,G,"Rough air speed, VRA",261,261,,,175
+25.1519,G,"Weight, center of gravity, and weight distribution",261,261,25.23|25.27,must,223
+25.1521,G,Powerplant limitations,261,262,25.1516,must|may,2198
+25.1522,G,Auxiliary power unit limitations,262,262,,must,292
+25.1523,G,Minimum flight crew,262,262,,must|required,330
+25.1525,G,Kinds of operation,262,262,25.1093|25.1043|25.1521,must,1714
+25.1527,G,Ambient air temperature and operating altitude,262,263,,must,314
+25.1529,G,Instructions for Continued Airworthiness,263,263,,must|may,471
+25.1531,G,Maneuvering flight load factors,263,263,25.333,must,190
+25.1533,G,Additional operating limitations,263,263,25.121,must,560
+25.119,G,and 25.121(d) for altitudes and ambient temperatures),263,264,25.121|25.109|25.113|25.1420|25.1527|25.1533,must|may,1798
+25.1535,G,ETOPS approval,264,264,25.3,must,239
+25.1541,G,General,264,264,,,18
+25.1543,G,Instrument markings: general,264,264,,,159
+25.1545,G,Airspeed limitation information,264,264,25.1583,required|must,148
+25.1547,G,Magnetic direction indicator,264,264,25.1535,must|required|may,1295
+25.1549,G,Powerplant and auxiliary power unit instruments,264,265,,required,208
+25.1551,G,Oil quantity indication,265,265,,must,182
+25.1553,G,Fuel quantity indicator,265,265,,must,290
+25.1555,G,Control markings,265,265,25.677|25.699|25.729|25.1549,must|required,1785
+25.1557,G,Miscellaneous markings and placards,265,266,,,226
+25.1561,G,Safety equipment,266,266,,,126
+25.1563,G,Airspeed placard,266,267,25.811|25.1557,must|required,2369
+25.1581,G,General,267,267,,,114
+25.1583,G,Operating limitations,267,268,25.1587|25.1507|25.1515|25.1581,must|required|may|unless|should,2690
+25.1585,G,Operating procedures,268,269,25.1521|25.1522|25.1549|25.1553|25.1519|25.29|25.1523|25.1525|25.1527|25.1533|25.1583,must|required,2644
+25.1587,G,Performance information,269,269,,may|must,509
+25.953,G,"is necessary for safety must be furnished, together with instructions for placing the fuel system in",269,270,25.251|25.1303|25.115|25.123|25.125|25.103|25.101|25.1533|25.1585|25.1587,must|may|required|unless,2824
+25.1701,H,Definition,270,270,,,2054
+25.1703,H,Function and installation: EWIS,270,271,,,42
+25.1705,H,Systems and functions: EWIS,271,271,25.773,must|required,1671
+25.981,H,Fuel tank ignition prevention,271,271,,,43
+25.1165,H,Engine ignition systems,271,271,,,38
+25.1310,H,Power source capacity and distribution,271,271,,,53
+25.1316,H,System lightning protection,271,271,25.1331,,96
+25.1351,H,General,271,271,,,22
+25.1355,H,Distribution system,271,271,,,34
+25.1360,H,Precautions against injury,271,271,25.1362|25.1365|25.1431|25.1701|25.1705,,386
+25.1707,H,System separation: EWIS,271,272,,must|unless,3339
+25.1709,H,System safety: EWIS,272,273,,must,80
+25.1711,H,Component identification: EWIS,273,273,25.1709|25.1707,must|required,2734
+25.1713,H,Fire protection: EWIS,273,274,,,32
+25.1715,H,Electrical bonding and protection against static electricity: EWIS,274,274,,,77
+25.1717,H,Circuit protective devices: EWIS,274,274,25.1357,must|required,281
+25.1719,H,Accessibility provisions: EWIS,274,274,,must,165
+25.1721,H,Protection of EWIS,274,274,,,29
+25.1723,H,Flammable fluid fire protection: EWIS,274,274,25.863|25.831|25.899|25.1711,must|may|unless,2151
+25.1725,H,Powerplants: EWIS,274,275,,,28
+25.1727,H,Flammable fluid shutoff means: EWIS,275,275,25.1189,must,311
+25.1729,H,Instructions for Continued Airworthiness: EWIS,275,275,,must,242
+25.1731,H,Powerplant and APU fire detector system: EWIS,275,275,,,56
+25.1733,H,"Fire detector systems, general: EWIS",275,275,25.854|25.858,required|must|unless,424
+25.1801,I,SFAR No. 111—Lavatory Oxygen Systems,275,403,25.903|25.1203|25.1725|25.21|25.143|25.207|25.1523|25.853|25.855|25.857|25.4|25.1529|25.1729|25.571|25.981|25.1701|25.954|25.1707|25.1711|25.1141|25.777|25.1305|25.803|25.1419|25.955|25.959|25.1535|25.1309|25.1317|25.5|25.1420|25.119,must|may|unless|required|should|shall,220320

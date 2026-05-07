@@ -1,0 +1,14 @@
+# §25.1522 Auxiliary power unit limitations
+
+Subpart: G
+Pages: 262-262
+Cross references: none
+Modal keywords: must
+Source file: 14 CFR Part 25 (up to date as of 4-30-2026).pdf
+
+## Source Text
+
+§ 25.1522 Auxiliary power unit limitations.
+If an auxiliary power unit is installed in the airplane, limitations established for the auxiliary power unit, including
+categories of operation, must be specified as operating limitations for the airplane.
+[Amdt. 25-72, 55 FR 29786, July 20, 1990]

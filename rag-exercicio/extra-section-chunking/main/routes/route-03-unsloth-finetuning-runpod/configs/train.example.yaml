@@ -1,0 +1,27 @@
+# QLoRA (4-bit base + LoRA adapters) — lower VRAM; see train.full_ft.example.yaml for full fine-tuning.
+# Copy to train.local.yaml (gitignored) and adjust paths on the pod.
+
+full_finetune: false
+
+# Example: pick the HF id that matches your Route 1/2 model family (adjust on RunPod).
+base_model_id: unsloth/Llama-3.2-1B-Instruct-bnb-4bit
+dataset_path: data/generated/sft_v1.jsonl
+output_dir: data/generated/lora_out_v1
+max_seq_length: 2048
+learning_rate: 2.0e-4
+num_train_epochs: 1
+lora_r: 16
+lora_alpha: 16
+lora_dropout: 0.0
+per_device_train_batch_size: 1
+gradient_accumulation_steps: 8
+use_qlora: true
+warmup_ratio: 0.03
+logging_steps: 10
+save_steps: 200
+seed: 42
+
+# Notes:
+# - For ~24 GB: prefer QLoRA + 1B–2B class models; reduce max_seq_length if OOM.
+# - Full fine-tuning: set full_finetune: true, use_qlora: false, non-4bit base id, lower LR (see train.full_ft.example.yaml).
+# - base_model_id should match the HF checkpoint you evaluate (same tokenizer family as Ollama tag when possible).

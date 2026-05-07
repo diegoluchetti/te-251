@@ -1,0 +1,110 @@
+{
+  "recipe": {
+    "model_providers": [
+      {
+        "name": "provider_local",
+        "endpoint": "",
+        "provider_type": "openai",
+        "extra_headers": {},
+        "extra_body": {},
+        "is_local": true
+      }
+    ],
+    "mcp_providers": [],
+    "model_configs": [
+      {
+        "alias": "provider_column",
+        "model": "",
+        "provider": "provider_local",
+        "inference_parameters": {
+          "temperature": 0.7
+        }
+      }
+    ],
+    "seed_config": {
+      "source": {
+        "seed_type": "local",
+        "path": "/home/dlrego/te251-route2-unsloth-import/part25_section_seed.jsonl"
+      },
+      "sampling_strategy": "ordered",
+      "selection_strategy": null
+    },
+    "tool_configs": [],
+    "columns": [
+      {
+        "column_type": "llm-structured",
+        "name": "section_qa",
+        "drop": false,
+        "model_alias": "provider_column",
+        "prompt": "You are working with 14 CFR Part 25 (airworthiness).\n\nSection ID: {{ section_id }}\nTitle: {{ title }}\nPage range: {{ page_range }}\n\nRegulatory text:\n---\n{{ text }}\n---\n\nGiven ONLY the text above, generate one answerable question, a concise grounded answer, and an exact supporting quote copied verbatim from the text. If the text is too short or non-substantive, set question and answer to empty strings and evidence_quote to empty string.",
+        "system_prompt": "",
+        "with_trace": "none",
+        "extract_reasoning_content": false,
+        "output_format": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["question", "answer", "evidence_quote"],
+          "properties": {
+            "question": { "type": "string" },
+            "answer": { "type": "string" },
+            "evidence_quote": { "type": "string" }
+          }
+        }
+      }
+    ],
+    "processors": []
+  },
+  "run": {
+    "rows": 5,
+    "preview": true,
+    "output_formats": ["jsonl"]
+  },
+  "ui": {
+    "nodes": [
+      { "id": "seed", "x": 520, "y": 663, "width": 400 },
+      { "id": "provider_local", "x": -424, "y": 420, "width": 400 },
+      { "id": "provider_column", "x": 48, "y": 386.5, "width": 400 },
+      { "id": "section_qa", "x": 520, "y": 439, "width": 400 }
+    ],
+    "edges": [
+      {
+        "from": "provider_local",
+        "to": "provider_column",
+        "type": "semantic",
+        "source_handle": "semantic-out",
+        "target_handle": "semantic-in"
+      },
+      {
+        "from": "provider_column",
+        "to": "section_qa",
+        "type": "semantic",
+        "source_handle": "semantic-out",
+        "target_handle": "data-in"
+      },
+      {
+        "from": "section_qa",
+        "to": "seed",
+        "type": "canvas",
+        "source_handle": "data-out-bottom",
+        "target_handle": "data-in-top"
+      }
+    ],
+    "layout_direction": "TB",
+    "seed_source_type": "local",
+    "seed_columns": [
+      "route",
+      "source_file",
+      "section_id",
+      "subpart",
+      "title",
+      "page_range",
+      "cross_references",
+      "modal_keywords",
+      "retrieval_label",
+      "text"
+    ],
+    "seed_drop_columns": [],
+    "seed_preview_rows": [],
+    "local_file_name": "part25_section_seed.jsonl"
+  }
+}
