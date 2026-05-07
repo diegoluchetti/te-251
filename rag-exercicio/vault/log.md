@@ -406,3 +406,11 @@
 - `section_aware_rag_ieee.tex`: subseccao **Neural Computer-Inspired KPIs** com disclaimer (nao implementa NC/CNC); CNC, Turing completeness, memoria efetiva; contraste NTM/DNC (Graves et al., 2014; 2016) vs. linha Zhuge et al.; `\label{sec:nc-inspired-kpis}`; alinhamento de abstract, Evaluation Design, Formal Definitions, Discussion e conclusao.
 - `references.bib`: `graves2014ntm`, `graves2016dnc`.
 - `vault/design-decisions.md`: **DD-022**.
+
+## [2026-05-07] git | Push experimentos para GitHub (sem paper)
+
+- Raiz do repo: `te-251/` remoto `https://github.com/diegoluchetti/te-251.git`.
+- `.gitignore` na raiz: exclui `rag-exercicio/extra-section-chunking/paper/`, `/*.pdf`, caches `unsloth_compiled_cache`, `meu-modelo-route3`, `.pytest_cache`, `artifacts`, `entregas`, `docs/superpowers`, pesos R3; permite `*.example`.
+- README na raiz (`README.md`) + `rag-exercicio/README.md` focados em experimentos e rotas.
+- Removido `rag-exercicio/.gitignore` duplicado; removido placeholder `main/shared/paper/.gitkeep`; removido ficheiro accidental de nome de 1 carácter em `route-02-section-aware-ui-rag/`.
+- Commit `98ae51c` na branch `main`, push efectuado.

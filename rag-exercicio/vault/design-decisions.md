@@ -184,3 +184,9 @@
 - Contexto: submissao a professores via Overleaf; zip só com fontes que compilam.
 - Decisao: manter `section_aware_rag_ieee.tex`, `references.bib`, fragmentos `route*_*.tex` usados por `\\input`; remover artefactos de build (PDF opcional local), `*_updated*`, `*_ci.pdf`, markdown auxiliar AIRA/narrativa, legado `route3_llama_route123_aggregate.tex`, pasta `figures/` vazia; actualizar `extra-section-chunking/README.md` e `docs/implementation-plan.md`.
 - Status: aceito.
+
+## DD-025 - Git publico: só experimento; paper fora do remoto
+
+- Contexto: publicar no GitHub apenas o necessario para reproduzir benchmarks e rotas; paper IEEE fica fora (Overleaf).
+- Decisao: `.gitignore` em `te-251/.gitignore` ignora `rag-exercicio/extra-section-chunking/paper/` e PDFs na raiz do monorepo; README na raiz + `rag-exercicio/README.md` descrevem experimentos; sem rastrear caches/weights locais.
+- Status: aceito.
